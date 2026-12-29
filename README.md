@@ -1,5 +1,9 @@
 # Spool Studio
 
+> **Fork of [GeorgHo/SpoolStudio](https://github.com/GeorgHo/SpoolStudio)** with Prusament QR code scanning.
+> It uses its own app ID (`io.github.agners.spoolstudio`), so it can be installed next to the official app.
+> Settings are not shared between the two.
+
 ![Platform](https://img.shields.io/badge/Platform-Android-green)
 ![Kotlin](https://img.shields.io/badge/Kotlin-100%25-blue)
 ![Version](https://img.shields.io/badge/Version-3.1.3-cyan)

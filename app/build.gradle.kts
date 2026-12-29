@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.spoolstudio.com.spoolstudio.app"
+        applicationId = "io.github.agners.spoolstudio"
         minSdk = 29
         targetSdk = 36
         versionCode = 28
